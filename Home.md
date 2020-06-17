@@ -14,6 +14,7 @@ FOSSology generates a large set of data that can be exported to the time-series 
   * Using Prometheus as a data source ( Pull based architecture )
   * Using influxdb as a data source ( Push based architecture )
 * Created dashboard for each to showcase as POC of our idea.
+* Created document for basic terminology of Prometheus and grafana for the beginners[ Link ](https://github.com/darshank15/GSoC_2020_FOSSOlogy/blob/master/docs/architecture-docs/Prometheus_FOSSology%20Dashboard.pdf).
 * Link to commit: https://github.com/darshank15/GSoC_2020_FOSSOlogy/commit/121695cc6569b9f0a042d6b88f8bd8fc287633a7
 * Discuss with mentor about project and its goals and understand it more clearly.
 * Understanding bash script as it was used much more in many scripts in fossology.
