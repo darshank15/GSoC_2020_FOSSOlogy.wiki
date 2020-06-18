@@ -47,6 +47,6 @@ So we can do groupby based on INSTANCE as well as based on TYPE.
 * the issue is here: https://github.com/darshank15/GSoC_2020_FOSSOlogy/issues/2
 * Look into Makefile for configuration
 * Changed the code in `common-sysconfig.php` to get an input box in UI to configure FossDash URL and store it into the database table sysconfig.
-* Wrote script `update_config.py` which will trigger to read updated data from the database and modify fossdash.conf file.
+* Wrote script `run_me.py` which will trigger to read updated data from the database and modify fossdash.conf file.
 
 
