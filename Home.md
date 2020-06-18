@@ -48,5 +48,9 @@ So we can do groupby based on INSTANCE as well as based on TYPE.
 * Look into Makefile for configuration
 * Changed the code in `common-sysconfig.php` to get an input box in UI to configure FossDash URL and store it into the database table sysconfig.
 * Wrote script `run_me.py` which will trigger to read updated data from the database and modify fossdash.conf file.
+* I also started working on code to include VERSION info into the influx DB.
+* The issue is here: https://github.com/darshank15/GSoC_2020_FOSSOlogy/issues/3
+* Currently fetched all versions and build info from VERSION file. But later on, we can get this data from database table.
+
 
 
