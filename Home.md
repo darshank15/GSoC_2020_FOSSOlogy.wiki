@@ -42,4 +42,11 @@ So we can do groupby based on INSTANCE as well as based on TYPE.
 * Made a simple dashboard for the above newly generated data for the showcase.
 
 
+### Week_2 (08-June to 13-June)
+* Look into an issue for configuring fossdash to work on both Docker containers as well as in source code.
+* the issue is here: https://github.com/darshank15/GSoC_2020_FOSSOlogy/issues/2
+* Look into Makefile for configuration
+* Changed the code in `common-sysconfig.php` to get an input box in UI to configure FossDash URL and store it into the database table sysconfig.
+* Wrote script `update_config.py` which will trigger to read updated data from the database and modify fossdash.conf file.
+
 
