@@ -4,9 +4,11 @@ FOSSology generates a large set of data that can be exported to the time-series 
 
 ## Architecture 
 
-## Code based
-* We have an input box in UI-Configuration Variables for configuring the influxDB server URL where we need to push the data metrics.
-* Then we have fossology cron job scheduler which will trigger fossdash-publish.run to run at every minute to get latest data from fossology database and push those metrics to influxDB.
+## Code base
+* We have an input box in UI-Configuration Variables for configuring the influxDB server URL where we need to push the data metrics. -- `Admin > Customize menu`
+* Then we have fossology cron job scheduler which will trigger fossdash-publish.run to run at every minute to get latest data from fossology database and push those metrics to influxDB. 
+  * cron job file: `/etc/cron.d/fossology`
+  * fossdash-publish.run file: `/etc/local/lib/fossology/fossdash-publish.run`
 * We have set up and configured the grafana server to get all data from influxDB using multiple queries and show them into a dashboard in a meaningful way using charts and graphs.
 
 
