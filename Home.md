@@ -3,6 +3,7 @@
 FOSSology generates a large set of data that can be exported to the time-series influx database and visualized with the help of Grafana. I will write scripts that collect useful data from FOSSology DB (Postgres) and expose the into influx DB. Develop a Monitoring dashboard in Grafana by integrating influx as an input data source.
 
 ## Architecture 
+[[https://github.com/darshank15/GSoC_2020_FOSSOlogy/blob/master/docs/architecture-docs/fossdash_influxdb.jpg|alt=architecture_image]]
 
 ## Code base
 * We have an input box in UI-Configuration Variables for configuring the influxDB server URL where we need to push the data metrics. -- `Admin > Customize menu`
@@ -65,6 +66,7 @@ So we can do groupby based on INSTANCE as well as based on TYPE.
 * Created charts Panel for it into the grafana.
 * Link to new commits: https://github.com/darshank15/fossology/commit/9d741682df78aa728e704a91af2a1a772eeac1f7
 * New Dashboard Looks like as below.
+[[https://github.com/darshank15/GSoC_2020_FOSSOlogy/blob/master/dashboard-images/2_dashboard_images_18_June_2020.png]]
 * Started wiki page for work done till now.
   * Included introduction, architecture, and codebase details of fossdash.
   * Included weekly report details.
