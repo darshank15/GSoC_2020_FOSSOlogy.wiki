@@ -67,7 +67,7 @@ So we can do groupby based on INSTANCE as well as based on TYPE.
 * Link to new commits: https://github.com/darshank15/fossology/commit/9d741682df78aa728e704a91af2a1a772eeac1f7
 * New Dashboard Looks like as below.
 [[https://github.com/darshank15/GSoC_2020_FOSSOlogy/blob/master/dashboard-images/2_dashboard_images_18_June_2020.png]]
-* Started wiki page for work done till now.
+* Started wiki page [Link to Wiki](https://github.com/darshank15/GSoC_2020_FOSSOlogy/wiki) for work done till now.
   * Included introduction, architecture, and codebase details of fossdash.
   * Included weekly report details.
 
