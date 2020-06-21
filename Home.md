@@ -57,7 +57,18 @@ So we can do groupby based on INSTANCE as well as based on TYPE.
 * Wrote script `run_me.py` which will trigger to read updated data from the database and modify fossdash.conf file.
 * I also started working on code to include VERSION info into the influx DB.
 * The issue is here: https://github.com/darshank15/GSoC_2020_FOSSOlogy/issues/3
-* Currently fetched all versions and build info from VERSION file. But later on, we can get this data from database table.
+* Currently fetched all versions and build info from the VERSION file. But later on, we can get this data from the database table.
+
+### Week_3 (15-June to 20-June)
+* Continue on the Configuration of fossdash.
+* Continue on including VERSION and build info into influxDB.
+* Created charts Panel for it into the grafana.
+* Link to new commits: https://github.com/darshank15/fossology/commit/9d741682df78aa728e704a91af2a1a772eeac1f7
+* New Dashboard Looks like as below.
+* Started wiki page for work done till now.
+  * Included introduction, architecture, and codebase details of fossdash.
+  * Included weekly report details.
+
 
 
 
