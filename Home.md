@@ -71,6 +71,16 @@ So we can do groupby based on INSTANCE as well as based on TYPE.
   * Included introduction, architecture, and codebase details of fossdash.
   * Included weekly report details.
 
+### Week_4 (22-June to 27-June)
+* Currently, we have two scripts are `fossdash-publish.py` (Python script) and `fossdash-publish.run` (bash script), also `fossdash.conf` file.
+* We can merge these two scripts into a single script, Which is easy to maintain and execute for fossdash.
+* converted and rewritten the bash script code of fossdash-publish.run into python file - fossdash-publish.py
+* segregated the VERSION content into three different parts: version, total commit since the last release, latest commit.
+* Link to Issue: https://github.com/darshank15/GSoC_2020_FOSSOlogy/issues/5
+* Link to commit: https://github.com/Orange-OpenSource/fossology/pull/1/commits/7226d27becd544d083d1a5d1feeaa0f3a088ae92
+* New Dashboard looks as follows.
+
+
 
 
 
