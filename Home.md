@@ -79,8 +79,7 @@ So we can do groupby based on INSTANCE as well as based on TYPE.
 * Link to Issue: https://github.com/darshank15/GSoC_2020_FOSSOlogy/issues/5
 * Link to commit: https://github.com/Orange-OpenSource/fossology/pull/1/commits/7226d27becd544d083d1a5d1feeaa0f3a088ae92
 * New Dashboard looks as follows.
-
-
+[[https://github.com/darshank15/GSoC_2020_FOSSOlogy/blob/master/dashboard-images/3_dashboard_images_26_June_2020.png]]
 
 
 
