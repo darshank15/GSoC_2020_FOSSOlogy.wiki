@@ -81,5 +81,17 @@ So we can do groupby based on INSTANCE as well as based on TYPE.
 * New Dashboard looks as follows.
 [[https://github.com/darshank15/GSoC_2020_FOSSOlogy/blob/master/dashboard-images/3_dashboard_images_26_June_2020.png]]
 
+### Week_5 (29-June to 04-July)
+* Rename UUID on a Fossology instance
+* Done with the first GSoC evalution.
+* Task-1 Cleaning old fossdash reported files.
+  * As of now we generating all reported files posts send the data to the influxDB. As the fossdash script may be running every day, the Amount of all reported files in local space will be larger and more disk consumption over the period of time.
+  * Implemented this functionality using `find` command (ctime, maxDepth)  to get and delete older reported file to save the disk space.
+* Task-2 Cron job configuration to schedule an interval for the fossdash script file.
+  * From configuration, the user can change the corn job schedule interval for fossdash.
+  * Done using `crontab` command to update cronjob interval.
+* Task-3 Implemented Enable/Disable button to control the functionality of the fossdash.
+
+
 
 
