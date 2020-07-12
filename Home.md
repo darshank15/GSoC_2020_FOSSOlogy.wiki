@@ -95,6 +95,18 @@ So we can do groupby based on INSTANCE as well as based on TYPE.
   * Link to Issue: https://github.com/darshank15/GSoC_2020_FOSSOlogy/issues/7
  
 
+### Week_6 (06-July to 11-July)
+* Fixed the issue:  Wrong permissions for fossdash folder
+  * Link to Issue: https://github.com/darshank15/GSoC_2020_FOSSOlogy/issues/8
+  * Link to commit:https://github.com/Orange-OpenSource/fossology/commit/33614caaf5e0924bf2620e08858a8be0bcb95eb8
+* Fixed the issue: Enabling Fossdash overrides existing CRON Setting 
+  * Link to Issue: https://github.com/darshank15/GSoC_2020_FOSSOlogy/issues/10
+  * Link to commit:https://github.com/Orange-OpenSource/fossology/commit/3e9bd88f36d990f70d5ce27c197fc5f3a7bf4f4c
+* Fixed the issue: Change metrics data filename to include timestamp 
+  * Link to Issue: https://github.com/darshank15/GSoC_2020_FOSSOlogy/issues/11
+  * Link to commit:https://github.com/Orange-OpenSource/fossology/commit/e45e32bf7d74eb8014426a50ebc3c2dc0142c5e0
+
+
 
 
 
