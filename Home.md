@@ -105,9 +105,10 @@ So we can do groupby based on INSTANCE as well as based on TYPE.
 * Fixed the issue: Change metrics data filename to include a timestamp 
   * Link to Issue: https://github.com/darshank15/GSoC_2020_FOSSOlogy/issues/11
   * Link to commit:https://github.com/Orange-OpenSource/fossology/commit/e45e32bf7d74eb8014426a50ebc3c2dc0142c5e0
-* Removed static path to run fossdash script from PHP code. Using GLOBALS variable : $GLOBALS['SysConf']['DIRECTORIES']['LIBEXECDIR'];
 * As of now, When we changed Instance_name then scripts will fetch only old reported files and replaces the old name with a new name. Now I have included the code to fetches all unreported files as well and replace fossology instance name into them.
 
+### Week_7 (13-July to 18-July)
+* Removed static path to run fossdash script from PHP code. Using GLOBALS variable : $GLOBALS['SysConf']['DIRECTORIES']['LIBEXECDIR'];
 
 
 
