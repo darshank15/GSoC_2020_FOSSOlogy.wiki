@@ -109,6 +109,7 @@ So we can do groupby based on INSTANCE as well as based on TYPE.
 
 ### Week_7 (13-July to 18-July)
 * Removed static path to run fossdash script from PHP code. Using GLOBALS variable : $GLOBALS['SysConf']['DIRECTORIES']['LIBEXECDIR'];
+* On DISABLE the fossdash , we are doing grep to get fossdash cron entry and remove that single entry rather than doing `crontab -r`
 
 
 
