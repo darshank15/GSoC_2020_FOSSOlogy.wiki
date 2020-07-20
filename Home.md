@@ -30,7 +30,7 @@ This project is divided into two parts:
 * Developed a Dashboards in grafana to show these data metrics in a meaningful way.
   * General Dashboard: It shows combined information of all instances of fossology.
   * Instance-specific-Dashboard: It shows only instance-specific data metric on the dashboard. You can choose any specific instance name from the dropdown.
- * GitHub Branch (Publisher script): https://github.com/Orange-OpenSource/fossology/tree/dev/fossdash-exporter
+* GitHub Branch (Publisher script): https://github.com/Orange-OpenSource/fossology/tree/dev/fossdash-exporter
 * Github Repo (InfluxDB, Dashboard): https://github.com/Orange-OpenSource/fossdash
 
 ## Weekly Report
@@ -129,7 +129,17 @@ So we can do groupby based on INSTANCE as well as based on TYPE.
 
 ### Week_7 (13-July to 18-July)
 * Removed static path to run fossdash script from PHP code. Using GLOBALS variable : $GLOBALS['SysConf']['DIRECTORIES']['LIBEXECDIR'];
-* On DISABLE the fossdash , we are doing grep to get fossdash cron entry and remove that single entry rather than doing `crontab -r`
+* On DISABLE the fossdash, we are doing grep to get fossdash cron entry and remove that single entry rather than doing `crontab -r`
+* Added influxDB authentication by admin username and password.
+  * Link to Issue: https://github.com/darshank15/GSoC_2020_FOSSOlogy/issues/12
+  * part1: Enable authentication in InfluxDB. ==> Commit :[ Orange-OpenSource/fossdash@beff4fc](https://github.com/Orange-OpenSource/fossdash/commit/beff4fcc6e1ef51afc03805b393db2a1d54e4c05)
+  * part2: In the publisher script, Added authentication header to authenticate the sending data request. ==> Commit : [Orange-OpenSource/fossology@3b28e4a](https://github.com/Orange-OpenSource/fossology/commit/3b28e4a0486a9a730b890849c4c19fb689b1d64a)
+* Create generic Instance-oriented dashboard
+  * Link to Issue: https://github.com/darshank15/GSoC_2020_FOSSOlogy/issues/14
+  * Added an INSTANCE type in every metric field. So that we can perform filtering based on Instance ID.
+    * Commit: https://github.com/Orange-OpenSource/fossology/pull/3/commits/4519e84646768a1a61e221a922657064778e15e0
+  * Created Instance specific Dashboard. 
+    * Commit: https://github.com/Orange-OpenSource/fossdash/pull/1/commits/7aca878b4c0a1c32a43ac4b9223d64d5a22ade04
 
 
 
