@@ -27,7 +27,7 @@ This project is divided into two parts:
   * `src/lib/php/common-sysconfig.php`
 * Wrote a `fossdash-publisher` script in python to get the latest data from Postgres and convert them to InfluxDB standard formate and then push them to InfluxDB. 
   * `install/fossdash/fossdash-publish.py.in`
-* Developed a Dashboards to show these data metrics in a meaningful way.
+* Developed a Dashboards in grafana to show these data metrics in a meaningful way.
   * General Dashboard: It shows combined information of all instances of fossology.
   * Instance-specific-Dashboard: It shows only instance-specific data metric on the dashboard. You can choose any specific instance name from the dropdown.
 
