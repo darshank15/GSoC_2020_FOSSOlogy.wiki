@@ -22,13 +22,14 @@ This project is divided into two parts:
 * Checking fossdash log in `/srv/fossology/repository/fossdash/fossdash.log` file
 
 ## Codebase
-* We have an input box in UI-Configuration Variables for configuring the influxDB server URL where we need to push the data metrics. -- `Admin > Customize menu`
-* Then . 
-  * To check cron jobs: `crontab -l OR /var/spool/cron/crontabs`
-* Enable/Disable Fossdash from the configuration , Which adds and removes cronjob specific to Fossash.
-* 
-* We have set up and configured the grafana server to get all data from influxDB using multiple queries and show them into a dashboard in a meaningful way using charts and graphs.
-
+* Updated Fossology Sysconfig UI page to add fossdash configuration details.
+  * `src/www/ui/admin-config.php`
+  * `src/lib/php/common-sysconfig.php`
+* Wrote a `fossdash-publisher` script in python to get the latest data from Postgres and convert them to InfluxDB standard formate and then push them to InfluxDB. 
+  * `install/fossdash/fossdash-publish.py.in`
+* Developed a Dashboards to show these data metrics in a meaningful way.
+  * General Dashboard: It shows combined information of all instances of fossology.
+  * Instance-specific-Dashboard: It shows only instance-specific data metric on the dashboard. You can choose any specific instance name from the dropdown.
 
 ## Weekly Report
 ### Community Bonding (04-May - 01-June)
