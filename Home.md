@@ -9,6 +9,10 @@ This project is divided into two parts:
 ## Architecture 
 [[https://github.com/darshank15/GSoC_2020_FOSSOlogy/blob/master/docs/architecture-docs/fossdash_influxdb.jpg|alt=architecture_image]]
 
+## Configuration - To get Started 
+We can configure fossdash from the Fossology Sysconfig UI page.
+by going to `Admin->Customize`.
+
 ## Code base
 * We have an input box in UI-Configuration Variables for configuring the influxDB server URL where we need to push the data metrics. -- `Admin > Customize menu`
 * Then we have fossology cron job scheduler which will trigger fossdash-publish.run to run at every minute to get latest data from fossology database and push those metrics to influxDB. 
