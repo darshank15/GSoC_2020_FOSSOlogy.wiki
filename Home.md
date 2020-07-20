@@ -10,14 +10,16 @@ This project is divided into two parts:
 [[https://github.com/darshank15/GSoC_2020_FOSSOlogy/blob/master/docs/architecture-docs/fossdash_influxdb.jpg|alt=architecture_image]]
 
 ## Configuration - To get Started 
-We can configure fossdash from the Fossology Sysconfig UI page.
-by going to `Admin->Customize`.
-
-## Code base
+* We can configure fossdash from the Fossology Sysconfig UI page.
+  * by going to `Admin->Customize`.
+* Storing reported and unreported files in `/srv/fossology/repository/fossdash`
+* Checking fossdash log in `/srv/fossology/repository/fossdash/fossdash.log` file
+## Codebase
 * We have an input box in UI-Configuration Variables for configuring the influxDB server URL where we need to push the data metrics. -- `Admin > Customize menu`
-* Then we have fossology cron job scheduler which will trigger fossdash-publish.run to run at every minute to get latest data from fossology database and push those metrics to influxDB. 
-  * cron job file: `/etc/cron.d/fossology`
-  * fossdash-publish.run file: `/etc/local/lib/fossology/fossdash-publish.run`
+* Then we have fossology cron job scheduler which will trigger a fossdash-publisher script to run at every interval to get the latest data from fossology database and push those metrics to influxDB. 
+  * To check cron jobs: `crontab -l OR /var/spool/cron/crontabs`
+* Enable/Disable Fossdash from the configuration , Which adds and removes cronjob specific to Fossash.
+* 
 * We have set up and configured the grafana server to get all data from influxDB using multiple queries and show them into a dashboard in a meaningful way using charts and graphs.
 
 
