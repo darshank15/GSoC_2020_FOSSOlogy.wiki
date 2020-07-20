@@ -2,6 +2,10 @@
 ## Introduction 
 FOSSology generates a large set of data that can be exported to the time-series influx database and visualized with the help of Grafana. I will write scripts that collect useful data from FOSSology DB (Postgres) and expose them to influx DB. Develop a Monitoring dashboard in Grafana by integrating influx as an input data source.
 
+This project is divided into two parts:
+1. Generating meaningful data from fossology DB and publish those data to [InfluxDB](https://www.influxdata.com/) ( Time-series database ) using a [fossdash-publisher script](https://github.com/Orange-OpenSource/fossology/blob/dev/fossdash-exporter/install/fossdash/fossdash-publish.py.in).
+2. In the [Grafana](https://grafana.com/) using query tool, We can get InfluxDB data and show it using charts and graphs.
+
 ## Architecture 
 [[https://github.com/darshank15/GSoC_2020_FOSSOlogy/blob/master/docs/architecture-docs/fossdash_influxdb.jpg|alt=architecture_image]]
 
