@@ -142,6 +142,16 @@ So we can do groupby based on INSTANCE as well as based on TYPE.
   * Created Instance specific Dashboard. 
     * Commit: https://github.com/Orange-OpenSource/fossdash/pull/1/commits/7aca878b4c0a1c32a43ac4b9223d64d5a22ade04
 
+### Week_8 (20-July to 25-July)
+* Added token-based authentication in an influxDB.
+* Token(JWT token) generated using shared secrete key + username + expiration time.
+* Link to Commit: https://github.com/Orange-OpenSource/fossology/commit/0f81a157edcab002c99f5e0206fd8d4496ed8784
+* We can't overwrite same user with a different password. An added feature when the only password changed and username remain same. 
+* Created instance-specific dashboard , We can get a dropdown menu to select the particular instance.
+  * Added an INSTANCE type in every metric field. So that we can perform filtering based on Instance ID.
+    * Commit: https://github.com/Orange-OpenSource/fossology/pull/3/commits/4519e84646768a1a61e221a922657064778e15e0
+  * Created Instance specific Dashboard. 
+    * Commit: https://github.com/Orange-OpenSource/fossdash/pull/1/commits/7aca878b4c0a1c32a43ac4b9223d64d5a22ade04
 
 
 
