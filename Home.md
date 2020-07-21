@@ -30,7 +30,7 @@ This project is divided into two parts:
 * Developed a Dashboards in grafana to show these data metrics in a meaningful way.
   * General Dashboard: It shows combined information of all instances of fossology.
   * Instance-specific-Dashboard: It shows only instance-specific data metric on the dashboard. You can choose any specific instance name from the dropdown.
-* Checking corn job entry using : `crontab -l` OR `/var/spool/cron/crontabs/`
+* Checking cron job entry using : `crontab -l` OR `/var/spool/cron/crontabs/`
 * GitHub Branch (Publisher script): https://github.com/Orange-OpenSource/fossology/tree/dev/fossdash-exporter
 * Github Repo (InfluxDB, Dashboard): https://github.com/Orange-OpenSource/fossdash
 
