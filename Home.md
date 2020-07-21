@@ -152,7 +152,7 @@ So we can do groupby based on INSTANCE as well as based on TYPE.
     * Commit: https://github.com/Orange-OpenSource/fossology/pull/3/commits/4519e84646768a1a61e221a922657064778e15e0
   * Created Instance specific Dashboard. 
     * Commit: https://github.com/Orange-OpenSource/fossdash/pull/1/commits/7aca878b4c0a1c32a43ac4b9223d64d5a22ade04
-* Developed Instance specific Dashboard: See the image here: https://github.com/darshank15/GSoC_2020_FOSSOlogy/blob/master/dashboard-images/4_instance_specific_dashboard_images_21_July_2020.png
+  * See the image here: https://github.com/darshank15/GSoC_2020_FOSSOlogy/blob/master/dashboard-images/4_instance_specific_dashboard_images_21_July_2020.png
 
 
 
