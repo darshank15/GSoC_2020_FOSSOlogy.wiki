@@ -154,6 +154,12 @@ So we can do groupby based on INSTANCE as well as based on TYPE.
     * Commit: https://github.com/Orange-OpenSource/fossdash/pull/1/commits/7aca878b4c0a1c32a43ac4b9223d64d5a22ade04
   * See the image here: https://github.com/darshank15/GSoC_2020_FOSSOlogy/blob/master/dashboard-images/4_instance_specific_dashboard_images_21_July_2020.png
 
+### Week_8 (26-July to 31-July)
+* Adding error msg when Entering wrong input value.
+  * Link to Issue: https://github.com/darshank15/GSoC_2020_FOSSOlogy/issues/15
+* Added drop-down for Two different kinds of authentication on InfluxDB, Show/Hide below Auth fields accordingly.
+  * Link to Issue: https://github.com/darshank15/GSoC_2020_FOSSOlogy/issues/20
+* Earlier Some cron configuration is ignored. Corrected the Cron Validation.
 
 
 
