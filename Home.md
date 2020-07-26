@@ -10,6 +10,7 @@ This project is divided into two parts:
 [[https://github.com/darshank15/GSoC_2020_FOSSOlogy/blob/master/docs/architecture-docs/fossdash_influxdb.jpg|alt=architecture_image]]
 
 ## Configuration - To get Started 
+* Install fossology - You can get more information about fossology from Here : https://github.com/fossology/fossology/wiki
 * We can configure fossdash from the Fossology Sysconfig UI page.
   * by going to `Admin->Customize`.
 * `Enable/Disable` fossdash from above fossology UI sysconfig page.
@@ -18,6 +19,9 @@ This project is divided into two parts:
 * `Cron job Configuration`: we are triggering a fossdash-publisher script to run at every interval specified in the input box.
 * `Fossdash reported files cleaning`: Number of days after which successfully pushed metrics are cleaned up. Set to Zero to disable cleanup.
   * to save disk space and removes old reported files.
+* `Auth_type for InfluxDB`: you can choose either username_password based authentication or Token_based authentication to push data to inlfuxDB.
+   * `username_password`: Asked from InfluxDB admin to create username and password for you and have access  to the database `fossology_db`
+   * `token_based`: generate [JWT](https://jwt.io/) token by providing your influx username + shared secrete key of InfluxDB + expiration timestamp.
 * Storing reported and unreported metrics files in `/srv/fossology/repository/fossdash`
 * Checking fossdash log in `/srv/fossology/repository/fossdash/fossdash.log` file
 
