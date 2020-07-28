@@ -164,6 +164,7 @@ So we can do groupby based on INSTANCE as well as based on TYPE.
 * Added drop-down for Two different kinds of authentication on InfluxDB, Show/Hide below Auth fields accordingly.
   * Link to Issue: https://github.com/darshank15/GSoC_2020_FOSSOlogy/issues/20
 * Earlier Some cron configuration is ignored. Corrected the Cron Validation.
+* Updated Wiki page about how to get started with fossdash.
 
 
 
