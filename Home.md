@@ -22,6 +22,8 @@ This project is divided into two parts:
 * `Auth_type for InfluxDB`: you can choose either username_password based authentication or Token_based authentication to push data to inlfuxDB.
    * `username_password`: Asked from InfluxDB admin to create username and password for you and have access  to the database `fossology_db`
    * `token_based`: generate [JWT](https://jwt.io/) token by providing your influx username + shared secrete key of InfluxDB + expiration timestamp.
+
+## basepath and logs
 * Storing reported and unreported metrics files in `/srv/fossology/repository/fossdash`
 * Checking fossdash log in `/srv/fossology/repository/fossdash/fossdash.log` file
 
@@ -35,6 +37,8 @@ This project is divided into two parts:
   * General Dashboard: It shows combined information of all instances of fossology.
   * Instance-specific-Dashboard: It shows only instance-specific data metric on the dashboard. You can choose any specific instance name from the dropdown.
 * Checking cron job entry using : `crontab -l` OR `/var/spool/cron/crontabs/`
+
+## Git Repository
 * GitHub Branch (Publisher script): https://github.com/Orange-OpenSource/fossology/tree/dev/fossdash-exporter
 * Github Repo (InfluxDB, Dashboard): https://github.com/Orange-OpenSource/fossdash
 
@@ -165,7 +169,10 @@ So we can do groupby based on INSTANCE as well as based on TYPE.
   * Link to Issue: https://github.com/darshank15/GSoC_2020_FOSSOlogy/issues/20
 * Earlier Some cron configuration is ignored. Corrected the Cron Validation.
 * Updated Wiki page about how to get started with fossdash.
-
+* refactor code to convert fossdash script from python2 to python3.
+  * link to the issue: https://github.com/fossology/fossology/issues/1771
+  * link to commit: https://github.com/fossology/fossology/pull/1769/commits/608cbfdda2479da428b17a580d06532369b2f13a
+* fixed a small bug, on page-reload, showHide is not working. 
 
 
 
