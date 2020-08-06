@@ -1,10 +1,10 @@
 # Welcome to the GSoC_2020_FOSSOlogy (Fossdash) wiki!
 ## Introduction 
-FOSSology generates a large set of data that can be exported to the time-series influx database and visualized with the help of Grafana. I will write scripts that collect useful data from FOSSology DB (Postgres) and expose them to influx DB. Develop a Monitoring dashboard in Grafana by integrating influx as an input data source.
+FOSSology generates a large set of data that is exported to the time-series influx database and visualized with the help of Grafana. I Wrote a fossdash_publisher script that collects useful data from FOSSology DB (Postgres) and exposes them to influx DB. Developed a visualization dashboard in Grafana by integrating influx as an input data source.
 
 This project is divided into two parts:
 1. Generating meaningful data from fossology DB and publish those data to [InfluxDB](https://www.influxdata.com/) ( Time-series database ) using a [fossdash-publisher script](https://github.com/Orange-OpenSource/fossology/blob/dev/fossdash-exporter/install/fossdash/fossdash-publish.py.in).
-2. In the [Grafana](https://grafana.com/) using query tool, We can get InfluxDB data and show it using charts and graphs.
+2. In the [Grafana](https://grafana.com/) using a query tool, We can get InfluxDB data and show it using meaningful charts and graphs.
 
 ## Architecture 
 [[https://github.com/darshank15/GSoC_2020_FOSSOlogy/blob/master/docs/architecture-docs/fossdash_influxdb.jpg|alt=architecture_image]]
@@ -39,8 +39,8 @@ This project is divided into two parts:
 * Checking cron job entry using : `crontab -l` OR `/var/spool/cron/crontabs/`
 
 ## Git Repository
-* GitHub Branch (Publisher script): https://github.com/Orange-OpenSource/fossology/tree/dev/fossdash-exporter
-* Github Repo (InfluxDB, Dashboard): https://github.com/Orange-OpenSource/fossdash
+* GitHub PR (Publisher script): https://github.com/fossology/fossology/pull/1769
+* Github Repo (InfluxDB and Grafana Dashboard): https://github.com/Orange-OpenSource/fossdash
 
 ## Weekly Report
 ### Community Bonding (04-May - 01-June)
