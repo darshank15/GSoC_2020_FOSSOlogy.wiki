@@ -181,5 +181,12 @@ So we can do groupby based on INSTANCE as well as based on TYPE.
   * link to commit: https://github.com/fossology/fossology/pull/1769/commits/608cbfdda2479da428b17a580d06532369b2f13a
 * fixed a small bug, on page-reload, showHide is not working. 
 
+### Week_9 (03-August to 08-August)
+* Rebase and resolve merge conflict to get the latest changes from the master branch.
+* Wrote script for local installation of grafana and influxdb.
+  * Link to Issue: https://github.com/darshank15/GSoC_2020_FOSSOlogy/issues/18
+* Refactoring the fossdash_publisher script, to remove query metrics from code and put it into the configuration way.
+
+
 
 
