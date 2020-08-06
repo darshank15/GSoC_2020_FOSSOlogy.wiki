@@ -44,7 +44,7 @@ This project is divided into two parts:
 * Github Repo (InfluxDB and Grafana Dashboard): https://github.com/Orange-OpenSource/fossdash
 
 ## Team 
-* Student: Darshan Kansagara
+* Student: Darshan Kansagara ([darshank15](https://github.com/darshank15))
 * Mentor(s): Gaurav Mishra (@GMishx), Shaheem Azmal (@shaheemazmalmmd), Sandipbhuyan (@sandipbhuyan) 
 
 
