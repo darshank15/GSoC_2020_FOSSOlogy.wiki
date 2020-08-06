@@ -27,6 +27,7 @@ This project is divided into two parts:
 * Storing reported and unreported metrics files in `/srv/fossology/repository/fossdash`
 * Checking fossdash log in `/srv/fossology/repository/fossdash/fossdash.log` file
 
+
 ## Codebase
 * Updated Fossology Sysconfig UI page to add fossdash configuration details.
   * `src/www/ui/admin-config.php`
@@ -41,6 +42,12 @@ This project is divided into two parts:
 ## Git Repository
 * GitHub PR (Publisher script): https://github.com/fossology/fossology/pull/1769
 * Github Repo (InfluxDB and Grafana Dashboard): https://github.com/Orange-OpenSource/fossdash
+
+## Team 
+* Student: Darshan Kansagara
+* Mentor(s): Gaurav Mishra (@GMishx), Shaheem Azmal (@shaheemazmalmmd), Sandipbhuyan (@sandipbhuyan) 
+
+
 
 ## Weekly Report
 ### Community Bonding (04-May - 01-June)
