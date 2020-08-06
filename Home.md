@@ -9,8 +9,8 @@ This project is divided into two parts:
 ## Architecture 
 [[https://github.com/darshank15/GSoC_2020_FOSSOlogy/blob/master/docs/architecture-docs/fossdash_influxdb.jpg|alt=architecture_image]]
 
-## Configuration - To get Started 
-* Install fossology - You can get more information about fossology from Here : https://github.com/fossology/fossology/wiki
+## Configuration - To Get Started with Fossdash
+* Install fossology - You can get more information about fossology from Here: https://github.com/fossology/fossology/wiki
 * We can configure fossdash from the Fossology Sysconfig UI page.
   * by going to `Admin->Customize`.
 * `Enable/Disable` fossdash from above fossology UI sysconfig page.
