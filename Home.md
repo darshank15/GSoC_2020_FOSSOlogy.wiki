@@ -1,4 +1,4 @@
-# Welcome to the GSoC_2020_FOSSOlogy (Fossdash) wiki!
+# Welcome to the GSoC_2020_FOSSology (Fossdash) wiki!
 ## Introduction 
 FOSSology generates a large set of data that is exported to the time-series influx database and visualized with the help of Grafana. I Wrote a fossdash_publisher script that collects useful data from FOSSology DB (Postgres) and exposes them to influx DB. Developed a visualization dashboard in Grafana by integrating influx as an input data source.
 
