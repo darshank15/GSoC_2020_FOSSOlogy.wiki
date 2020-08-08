@@ -186,7 +186,8 @@ So we can do groupby based on INSTANCE as well as based on TYPE.
 * Wrote script for local installation of grafana and influxdb.
   * Link to Issue: https://github.com/darshank15/GSoC_2020_FOSSOlogy/issues/18
 * Refactoring the fossdash_publisher script, to remove query metrics from code and put it into the configuration way.
-
+  * link to Issue: https://github.com/fossology/fossology/issues/1776
+  * link to commit: https://github.com/fossology/fossology/commit/aed5a17b8e2a99fcf14fa2b6b8830acfc55fdaed
 
 
 
