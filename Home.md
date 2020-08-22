@@ -101,7 +101,7 @@ This project is divided into two parts:
 ## Git Repository
 * GitHub Repo (Publisher script): https://github.com/fossology/fossology/
 * Github Repo (InfluxDB and Grafana Dashboard): https://github.com/Orange-OpenSource/fossdash
-  * Accepted Pull Request:
+  * Accepted & Merged Pull Request:
     * https://github.com/Orange-OpenSource/fossdash/pull/1
     * https://github.com/Orange-OpenSource/fossdash/pull/3 
 
