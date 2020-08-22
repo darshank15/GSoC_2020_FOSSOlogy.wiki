@@ -63,6 +63,7 @@ This project is divided into two parts:
 ## basepath and logs
 * Storing reported and unreported metrics files in `/srv/fossology/repository/fossdash`
 * Checking fossdash log in `/srv/fossology/repository/fossdash/fossdash.log` file
+* Fossdash metrics config: `/srv/fossology/repository/fossdash/fossdash_metrics.yml`
 
 
 ## Codebase
@@ -70,10 +71,10 @@ This project is divided into two parts:
   * `src/lib/php/fossdash-config.php`
   * `src/www/ui/admin-fossdash-config.php`
 
-* Changes in fossology sysconfig UI to implement Bootstrap functionality.
+* Changes in fossology sysconfig UI to add Bootstrap classes.
   * `src/www/ui/admin-config.php`
   * `src/lib/php/common-sysconfig.php`
-
+* changes in respective `Makefile`
 * Wrote a `fossdash-publisher` script in python to get the latest data from Postgres and convert them to InfluxDB standard formate and then push them to InfluxDB. 
   * `install/fossdash/fossdash-publish.py.in`
   * Metric-reported config for fossdash: `install/fossdash/fossdash_metrics.yml`
@@ -83,7 +84,7 @@ This project is divided into two parts:
 * Checking cron job entry using : `crontab -l` OR `/var/spool/cron/crontabs/`
 
 ## Git Repository
-* GitHub PR (Publisher script): https://github.com/fossology/fossology/pull/1769
+* GitHub Repo (Publisher script): https://github.com/fossology/fossology/
 * Github Repo (InfluxDB and Grafana Dashboard): https://github.com/Orange-OpenSource/fossdash
 
 ## Team 
