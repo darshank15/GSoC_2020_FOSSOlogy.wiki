@@ -23,8 +23,8 @@ This project is divided into two parts:
   * If you leave this field empty, It automatically used the default UUID (e.g. 569ef786-4182-4b8d-bbf4-bbe055cfc3f3 )
   * you can configure your custom unique fossology instance name.
 * `Cron job Configuration`: we are triggering a fossdash-publisher script to run at every interval specified according to the cronjob interval.
-   * Every minute: * * * * *
-   * Schedule a cron to execute at 1am daily: 0 1 * * *
+   * Every minute: `* * * * *`
+   * Schedule a cron to execute at 1am daily: `0 1 * * *`
 * `Fossdash reported files cleaning`: Number of days for which the successfully pushed metrics are archived. Older data will be deleted. Leave empty to disable cleanup.
   * To save disk space and removes old reported files.
   * Set it to zero to delete **all** reported files.
