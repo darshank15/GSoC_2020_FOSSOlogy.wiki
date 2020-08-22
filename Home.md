@@ -47,6 +47,18 @@ This project is divided into two parts:
      * Paste the shared secret in the VERIFY SIGNATURE block
      * Copy the Token from the left box
      * Test the token with: `curl -XPOST "localhost:8086/query?db=fossology_db"  -H 'Authorization: <token>' --data-urlencode 'q=show MEASUREMENTS'`
+* `Fossdash metric-reporting config` : you can modify(inlude/exclude) fossdash metrics display in dashboard by using this configuration. 
+   * If you leave empty: It used the default metric config file. `install/fossdash/fossdash_metrics.yml`
+   * If you want to add a new metric field in the dashboard
+     * Add new metric name in the `QUERIES_NAME` list;
+       * ```
+           QUERIES_NAME: [ ... , "number_of_users" ]
+         ```
+     * Add same query name and its related query to fetch the data from postgres (fossologyDB)
+       * ```
+           QUERY:
+              number_of_users: "SELECT count(u.*) AS users FROM users u;" 
+         ```
 
 ## basepath and logs
 * Storing reported and unreported metrics files in `/srv/fossology/repository/fossdash`
