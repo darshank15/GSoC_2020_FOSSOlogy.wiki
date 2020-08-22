@@ -57,6 +57,8 @@ This project is divided into two parts:
      * Add same query name and its related query to fetch the data from postgres (fossologyDB)
        * ```
            QUERY:
+              ... 
+              ...
               number_of_users: "SELECT count(u.*) AS users FROM users u;" 
          ```
 
