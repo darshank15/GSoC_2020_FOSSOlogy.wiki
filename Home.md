@@ -61,6 +61,19 @@ This project is divided into two parts:
               ...
               number_of_users: "SELECT count(u.*) AS users FROM users u;" 
          ```
+## Fossdash - Grafana Dashboard 
+* Clone this repository: https://github.com/Orange-OpenSource/fossdash
+* Configure Environment variable for grafana and influxDB
+  * SERVICE_URL_ROOT=`http://localhost`
+  * INFLUXDB_ADMIN_USER=`admin`
+  * INFLUXDB_ADMIN_PASSWORD=`admin` 
+  * etc...
+* Once you are done with the configuration, you can run this as docker instance: `docker-compose up -d`
+* go to `http://localhost:8081/grafana`
+  * There two dashboard
+    * `Instances-Specific_FOSSY_DASH`: You can choose fossology instances from drop-down to get all stats related to the selected instance.
+    * `FOSSY_DASH`: generic dashboard gives stats about all fossology instance.
+  * you can change the time range to get statistics between two times. `Absolute time range` at the top right corner.
 
 ## basepath and logs
 * Storing reported and unreported metrics files in `/srv/fossology/repository/fossdash`
