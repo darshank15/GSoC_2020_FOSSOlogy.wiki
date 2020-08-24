@@ -78,7 +78,7 @@ This project is divided into two parts:
 ## basepath and logs
 * Storing reported and unreported metrics files in `/srv/fossology/repository/fossdash`
 * Checking fossdash log in `/srv/fossology/repository/fossdash/fossdash.log` file
-* Fossdash metrics config: `/srv/fossology/repository/fossdash/fossdash_metrics.yml`
+* Fossdash metrics config: `/usr/local/etc/fossology/fossdash_metrics.yml`
 
 
 ## Codebase
