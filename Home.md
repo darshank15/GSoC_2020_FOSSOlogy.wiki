@@ -252,6 +252,22 @@ So we can do groupby based on INSTANCE as well as based on TYPE.
 * Refactoring the fossdash_publisher script, to remove query metrics from code and put it into the configuration way.
   * link to Issue: https://github.com/fossology/fossology/issues/1776
   * link to commit: https://github.com/fossology/fossology/commit/aed5a17b8e2a99fcf14fa2b6b8830acfc55fdaed
+* Created a new UI Menu page for fossdash.
+  * `src/lib/php/fossdash-config.php`
+  * `src/www/ui/admin-fossdash-config.php`
+  * Link to commit: https://github.com/fossology/fossology/pull/1769/commits/941ebbca601b7d906f24028bd319fdef462e58ab
+* Created fossdash dependency installation script.
+  * Link to commit: https://github.com/fossology/fossology/pull/1769/commits/941ebbca601b7d906f24028bd319fdef462e58ab
 
+### Week_10 (10-August to 15-August)
+* Fossdash metric configuration: If you don't provide any custom metric config, used default metric config file store in the fossology config folder.
+  * `/usr/local/etc/fossology/fossdash_metrics.yml`
+  * Link to commit: https://github.com/fossology/fossology/pull/1769/commits/8584eac78d063aa54de531b1a38211ac09924c38
+* Update find command in for reported file cleaning fossdash publisher script.
+  * When entering the cleaning interval=0, Then delete all the reported file, No archive.
+* fix(dashboard): removed version info from the generic dashboard
+  * Removed version and build related information from the generic dashboard.
+  * Bugfix(Showing version data into all the field) of Instance specific dashboard.
+  * Link to PR: https://github.com/Orange-OpenSource/fossdash/pull/3
 
 
