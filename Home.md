@@ -265,6 +265,7 @@ So we can do groupby based on INSTANCE as well as based on TYPE.
   * Link to commit: https://github.com/fossology/fossology/pull/1769/commits/8584eac78d063aa54de531b1a38211ac09924c38
 * Update find command in for reported file cleaning fossdash publisher script.
   * When entering the cleaning interval=0, Then delete all the reported file, No archive.
+  * Link to Issue: https://github.com/darshank15/GSoC_2020_FOSSOlogy/issues/21
 * fix(dashboard): removed version info from the generic dashboard
   * Removed version and build related information from the generic dashboard.
   * Bugfix(Showing version data into all the field) of Instance specific dashboard.
