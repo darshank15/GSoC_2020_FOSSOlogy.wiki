@@ -271,4 +271,31 @@ So we can do groupby based on INSTANCE as well as based on TYPE.
   * Bugfix(Showing version data into all the field) of Instance specific dashboard.
   * Link to PR: https://github.com/Orange-OpenSource/fossdash/pull/3
 
+### Week_11 (17-August to 22-August)
+* Changed License information for the file created by me.
+  * Link to commit: https://github.com/Orange-OpenSource/fossdash/pull/4/commits/34a65748ce65d79b0cac38fb1759d3a6b6341d0e
+* Fossdash Config Page
+  * Made IMP words of description highlighted using italic and bold  HTML.
+  * Link to commit: https://github.com/fossology/fossology/pull/1769/commits/0e37b7e92328ea3a399d775183dcf43e7f9949fb
+* Removed(bootstrap file): removed bootstrap min js and it's related references.
+  * So you guys can do testing easily.
+  * All bootstrap classes are remains as it is in PHP file. Hence when you add a bootstrap file in the future, our Page again got better UI.
+  * Link to commit: https://github.com/fossology/fossology/pull/1769/commits/75fa9f1c40ef31ec10edad044535645051a8a04f
+* feat(log counter): Maintain and push log counter into influxDB
+  * Link to Issue: https://github.com/fossology/fossology/issues/1786
+  * Include code to maintain a counter for ERROR, FATAL, and WARNING of fossology.
+  * Fetch these data from our fossdash publisher script and push it into influxDB.
+    * Link to commit: https://github.com/fossology/fossology/pull/1769/commits/097e4f0c7c26e93a7084169f147da2332a394d00
+  * Creates these counter Stats charts on the grafana dashboard. 
+    * Link to commit: https://github.com/Orange-OpenSource/fossdash/pull/4/commits/8904d6d553f94fc1f2e0b609e30f0882df788265  
+* CRON health check can be improved
+  * Link to Issue: https://github.com/darshank15/GSoC_2020_FOSSOlogy/issues/22
+* Update source installation script for Grafana and influxDB.
+  * Link to commit: https://github.com/Orange-OpenSource/fossdash/pull/4/commits/eeb4acd1ef6e207cbb16289a516550402f1d5423
+* Writing setup and user documentation for fossdash
+  * Link to Issue: https://github.com/darshank15/GSoC_2020_FOSSOlogy/issues/23
+  * Link to document and steps are here: 
+    * https://github.com/darshank15/GSoC_2020_FOSSOlogy/wiki#configuration---to-get-started-with-fossdash
+    * https://github.com/darshank15/GSoC_2020_FOSSOlogy/wiki#fossdash---grafana-dashboard
+
 
