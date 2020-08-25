@@ -43,7 +43,7 @@ LOG_COUNT_INFO:
        * ```yaml
            QUERIES_NAME: [ ... , "pfile_count" ]
          ```
-     * Add same query name and its related DB_query to fetch the data from Postgres (fossologyDB)
+     * Add same query name and its related DB_query to fetch the data from Postgres (fossologyDB) in `QUERY`
        * ```yaml
            QUERY:
               ... 
