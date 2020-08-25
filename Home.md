@@ -9,6 +9,21 @@ This project is divided into two parts:
 ## Architecture 
 [[https://github.com/darshank15/GSoC_2020_FOSSOlogy/blob/master/docs/architecture-docs/fossdash_influxdb.jpg|alt=architecture_image]]
 
+## Fossdash - Grafana Dashboard 
+* Clone this repository: https://github.com/Orange-OpenSource/fossdash
+* Configure Environment variable for grafana and influxDB
+  * SERVICE_URL_ROOT=`http://localhost`
+  * INFLUXDB_ADMIN_USER=`admin`
+  * INFLUXDB_ADMIN_PASSWORD=`admin` 
+  * etc...
+* Once you are done with the configuration, you can run this as docker instance: `docker-compose up -d`
+* Browse to `http://localhost:8081/grafana`
+  * There two dashboards
+    * `Instances-Specific_FOSSY_DASH`: You can choose fossology instances from the drop-down to get all stats related to the selected instance.
+    * `FOSSY_DASH`: generic dashboard gives stats about all fossology instances.
+  * you can change the time range to get statistics between two times. `Absolute time range` at the top right corner.
+* you need to use this influxDB credential and InfluxDB URL in the below section to configure fossdash with Grafana.
+
 ## Configuration - To Get Started with Fossdash
 * Install fossology - You can get more information about fossology from Here: https://github.com/fossology/fossology/wiki
 * Install the fossdash dependency by running the script `install/fossdash/fossdash_dep_install.sh`
@@ -37,20 +52,7 @@ This project is divided into two parts:
 * `Fossdash metric-reporting config` : you can modify(inlude/exclude) fossdash metrics display in dashboard by using this configuration. 
    * If you leave empty: The default metric config file is used, `install/fossdash/fossdash_metrics.yml`
    * checkout detail steps for the configuration: [[Configuration-for-Fossdash-metric-reporting]]
-     
-## Fossdash - Grafana Dashboard 
-* Clone this repository: https://github.com/Orange-OpenSource/fossdash
-* Configure Environment variable for grafana and influxDB
-  * SERVICE_URL_ROOT=`http://localhost`
-  * INFLUXDB_ADMIN_USER=`admin`
-  * INFLUXDB_ADMIN_PASSWORD=`admin` 
-  * etc...
-* Once you are done with the configuration, you can run this as docker instance: `docker-compose up -d`
-* Browse to `http://localhost:8081/grafana`
-  * There two dashboards
-    * `Instances-Specific_FOSSY_DASH`: You can choose fossology instances from drop-down to get all stats related to the selected instance.
-    * `FOSSY_DASH`: generic dashboard gives stats about all fossology instances.
-  * you can change the time range to get statistics between two times. `Absolute time range` at the top right corner.
+
 
 ## basepath and logs
 * Storing reported and unreported metrics files in `/srv/fossology/repository/fossdash`
