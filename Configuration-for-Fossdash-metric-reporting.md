@@ -37,7 +37,19 @@ LOG_COUNT_INFO:
 
 ## Adding new QUERY metric
 * Include the name of query metric (e.g pfile_count ) in `QUERIES_NAME`
-* Add the same query metric name (pfile_count) and its respective query to fetch data from FossologyDB in `QUERY`.
+* Add the same query metric name (pfile_count) and its respective query to fetch data from FossologyDB into `QUERY`.
+* Example
+     * Add new query name in the `QUERIES_NAME` list;
+       * ```yaml
+           QUERIES_NAME: [ ... , "pfile_count" ]
+         ```
+     * Add same query name and its related DB_query to fetch the data from Postgres (fossologyDB)
+       * ```yaml
+           QUERY:
+              ... 
+              ...
+              pfile_count: "select count(*) from pfile;" 
+         ```
 
 ## VERSION_INFO config
 * you can **enable** `VERSION_INFO` metric into the dashboard by `display: "YES"`
