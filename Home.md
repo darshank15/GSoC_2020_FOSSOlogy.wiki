@@ -32,21 +32,8 @@ This project is divided into two parts:
    * `username_password`: Asked from InfluxDB admin to create username and password for you and have access  to the database `fossology_db`
      * To test user_password auth: `curl -XPOST "localhost:8086/query?db=fossology_db&u=admin&p=admin"  --data-urlencode 'q=show MEASUREMENTS'`
    * `token_based`: generate [JWT](https://jwt.io/) token by providing your influx username + shared secrete key of InfluxDB (get it from InfluxDB config file) + expiration timestamp.
-   * Steps to generate InfluxDB token
-     * Read doc here: https://docs.influxdata.com/influxdb/v1.8/administration/authentication_and_authorization/#authenticate-using-jwt-tokens
-     * Find or define  the `shared-secret` value in the config file `influxdb-etc/influxdb.conf`
-     * Create a Unix timestamp: Either use `date "+%s" -d "2020/12/22"` or https://www.unixtimestamp.com/
-     * Generate token here: https://jwt.io/
-     * Write, in the data block, replace admin and timestamp
-       ```
-       {
-            "username": "admin",
-            "exp": 1607731200
-       }
-       ```
-     * Paste the shared secret in the VERIFY SIGNATURE block
-     * Copy the Token from the left box
-     * Test the token with: `curl -XPOST "localhost:8086/query?db=fossology_db"  -H 'Authorization: <token>' --data-urlencode 'q=show MEASUREMENTS'`
+   * Detailed Steps to generate InfluxDB token: [[Steps-to-generate-InfluxDB-token]]
+     
 * `Fossdash metric-reporting config` : you can modify(inlude/exclude) fossdash metrics display in dashboard by using this configuration. 
    * If you leave empty: The default metric config file is used, `install/fossdash/fossdash_metrics.yml`
    * checkout detail steps for the configuration: [[Configuration-for-Fossdash-metric-reporting]]
