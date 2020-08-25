@@ -9,7 +9,7 @@ This project is divided into two parts:
 ## Architecture 
 [[https://github.com/darshank15/GSoC_2020_FOSSOlogy/blob/master/docs/architecture-docs/fossdash_influxdb.jpg|alt=architecture_image]]
 
-## Fossdash - Grafana Dashboard 
+## Fossdash : setup InfluxDB and Grafana Dashboard 
 * Clone this repository: https://github.com/Orange-OpenSource/fossdash
 * Configure Environment variable for grafana and influxDB
   * SERVICE_URL_ROOT=`http://localhost`
