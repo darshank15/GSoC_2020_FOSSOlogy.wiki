@@ -24,7 +24,7 @@ This project is divided into two parts:
   * you can change the time range to get statistics between two times. `Absolute time range` at the top right corner.
 * you need to use this influxDB credential and InfluxDB URL in the below section to configure fossdash with Grafana.
 
-## Configuration - To Get Started with Fossdash
+## Fossdash: Install fossology and Configure the fossdash
 * Install fossology - You can get more information about fossology from Here: https://github.com/fossology/fossology/wiki
 * Install the fossdash dependency by running the script `install/fossdash/fossdash_dep_install.sh`
 * We can configure fossdash from the Fossology Sysconfig UI page.
