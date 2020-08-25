@@ -1,4 +1,4 @@
-# Configuration for Fossdash metric-reporting 
+# How to configure Fossdash metric-reporting config
 
 ## Example of `fossdash_metrics.yml`
 
