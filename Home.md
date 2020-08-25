@@ -77,6 +77,7 @@ This project is divided into two parts:
 
 ## Git Repository
 * GitHub Repo (Publisher script): https://github.com/fossology/fossology/
+  * My local working branch: https://github.com/darshank15/fossology/tree/fossdash_gsoc2020
   * Pull request:
     * https://github.com/fossology/fossology/pull/1769
 * Github Repo (InfluxDB and Grafana Dashboard): https://github.com/Orange-OpenSource/fossdash
@@ -86,6 +87,7 @@ This project is divided into two parts:
 
 ## Team 
 * Student: Darshan Kansagara ([darshank15](https://github.com/darshank15))
+* The Project Mentor : Nicolas Toussaint ([NicolasToussaint](https://github.com/NicolasToussaint))
 * Mentor(s): Gaurav Mishra (@GMishx), Shaheem Azmal (@shaheemazmalmmd), Sandipbhuyan (@sandipbhuyan) 
 
 
