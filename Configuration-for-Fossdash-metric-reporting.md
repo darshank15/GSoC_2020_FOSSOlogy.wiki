@@ -40,13 +40,20 @@ LOG_COUNT_INFO:
 * Add the same query metric name (pfile_count) and its respective query to fetch data from FossologyDB in `QUERY`.
 
 ## VERSION_INFO config
-* It shows the following information into the dashboard.
-  * 
 * you can **enable** `VERSION_INFO` metric into the dashboard by `display: "YES"`
 * you can **disable** `VERSION_INFO` metric into the dashboard by `display: "NO"`
+* It shows the following information into the dashboard.
+  * version = 3.8.0
+  * total_commit = 102
+  * latest_commit_id = gbcc7e973b
+  * branch = fossdash_gsoc2020
+  * build_date = 2020/08/25
+  * commit_date = 2020/08/25
 
 ## LOG_COUNT_INFO config
-* It shows the following information into the dashboard.
-  * 
 * you can **enable** `LOG_COUNT_INFO` metric into the dashboard by `display: "YES"`
 * you can **disable** `LOG_COUNT_INFO` metric into the dashboard by `display: "NO"`
+* It shows the following information into the dashboard.
+   * error_count = 1
+   * fata_count = 0
+   * warning_count = 5
