@@ -49,7 +49,7 @@ This project is divided into two parts:
      * Test the token with: `curl -XPOST "localhost:8086/query?db=fossology_db"  -H 'Authorization: <token>' --data-urlencode 'q=show MEASUREMENTS'`
 * `Fossdash metric-reporting config` : you can modify(inlude/exclude) fossdash metrics display in dashboard by using this configuration. 
    * If you leave empty: The default metric config file is used, `install/fossdash/fossdash_metrics.yml`
-   * checkout detail steps for the configuration: https://github.com/darshank15/GSoC_2020_FOSSOlogy/wiki/Configuration-for-Fossdash-metric-reporting
+   * checkout detail steps for the configuration: [[Configuration-for-Fossdash-metric-reporting]]
      
 ## Fossdash - Grafana Dashboard 
 * Clone this repository: https://github.com/Orange-OpenSource/fossdash
