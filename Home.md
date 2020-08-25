@@ -49,18 +49,8 @@ This project is divided into two parts:
      * Test the token with: `curl -XPOST "localhost:8086/query?db=fossology_db"  -H 'Authorization: <token>' --data-urlencode 'q=show MEASUREMENTS'`
 * `Fossdash metric-reporting config` : you can modify(inlude/exclude) fossdash metrics display in dashboard by using this configuration. 
    * If you leave empty: The default metric config file is used, `install/fossdash/fossdash_metrics.yml`
-   * If you want to add a new metric field in the dashboard
-     * Add new metric name in the `QUERIES_NAME` list;
-       * ```
-           QUERIES_NAME: [ ... , "number_of_users" ]
-         ```
-     * Add same query name and its related query to fetch the data from postgres (fossologyDB)
-       * ```
-           QUERY:
-              ... 
-              ...
-              number_of_users: "SELECT count(u.*) AS users FROM users u;" 
-         ```
+   * checkout detail steps for the configuration: https://github.com/darshank15/GSoC_2020_FOSSOlogy/wiki/Configuration-for-Fossdash-metric-reporting
+     
 ## Fossdash - Grafana Dashboard 
 * Clone this repository: https://github.com/Orange-OpenSource/fossdash
 * Configure Environment variable for grafana and influxDB
