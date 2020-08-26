@@ -31,8 +31,6 @@ QUERY:
 VERSION_INFO:
   display: "YES"    # NO, If don't want to display VERSION and BUILD info
 
-LOG_COUNT_INFO:
-  display: "YES"   # NO, If don't want to display ERROR, FATAL and WARNING count
 ```
 
 ## Adding new QUERY metric
@@ -62,10 +60,3 @@ LOG_COUNT_INFO:
   * build_date = 2020/08/25
   * commit_date = 2020/08/25
 
-## LOG_COUNT_INFO config
-* you can **enable** `LOG_COUNT_INFO` metric into the dashboard by `display: "YES"`
-* you can **disable** `LOG_COUNT_INFO` metric into the dashboard by `display: "NO"`
-* It shows the following information into the dashboard.
-   * error_count = 1
-   * fata_count = 0
-   * warning_count = 5
