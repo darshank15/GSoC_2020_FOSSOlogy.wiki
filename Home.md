@@ -94,7 +94,14 @@ This project is divided into two parts:
 * The Project Mentor : Nicolas Toussaint ([NicolasToussaint](https://github.com/NicolasToussaint))
 * Mentor(s): Gaurav Mishra (@GMishx), Shaheem Azmal (@shaheemazmalmmd), Sandipbhuyan (@sandipbhuyan) 
 
-## FUTURE PLANS
+## Future Plans
+ * Planning to extract more useful metrics from fossologyDB.
+ * Creating a new dashboard for new metrics.
+ * Adding Log counter into Dashboard: such as count of error, fatal, warning in fossology.
+   * https://github.com/fossology/fossology/issues/1786
+   * https://github.com/Orange-OpenSource/fossdash/pull/5
+ * Maintaining fossdash repo and planning to add source installation for different OS.
+ * Continue contributing to FOSSology.
 
 ## Things I learned from Google Summer of Code 
 
