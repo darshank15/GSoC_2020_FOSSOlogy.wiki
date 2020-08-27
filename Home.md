@@ -1,6 +1,6 @@
-# Welcome to the GSoC_2020_FOSSology (Fossdash) wiki!
+# Welcome to the GSoC 2020 - FOSSology (Fossdash) wiki!
 
-## Introduction 
+## About Project 
 FOSSology generates a large set of data that is exported to the time-series influx database and visualized with the help of Grafana. I Wrote a fossdash_publisher script that collects useful data from FOSSology DB (Postgres) and exposes them to influx DB. Developed a visualization dashboard in Grafana by integrating influx as an input data source.
 
 This project is divided into two parts:
@@ -93,6 +93,15 @@ This project is divided into two parts:
 * Student: Darshan Kansagara ([darshank15](https://github.com/darshank15))
 * The Project Mentor : Nicolas Toussaint ([NicolasToussaint](https://github.com/NicolasToussaint))
 * Mentor(s): Gaurav Mishra (@GMishx), Shaheem Azmal (@shaheemazmalmmd), Sandipbhuyan (@sandipbhuyan) 
+
+## Deliverables
+| Tasks   | Planned | Completed     | 
+| :---:       |    :----:   |    :---:      |
+| Creating fossdash-publisher script     | Yes       | :heavy_check_mark: |
+| Integration with InlfuxDB and Grafana  | Yes        | :heavy_check_mark:  | 
+| Creating Dashboard on Grafana | Yes | :heavy_check_mark: |
+| Configuring fossdash from fossology | Yes | :heavy_check_mark: |
+| Handling report and unreported files on disk | Yes | :heavy_check_mark: | 
 
 ## Future Plans
  * Planning to extract more useful metrics from fossologyDB.
