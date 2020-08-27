@@ -10,6 +10,8 @@ This project is divided into two parts:
 ## Architecture 
 [[https://github.com/darshank15/GSoC_2020_FOSSOlogy/blob/master/docs/architecture-docs/fossdash_influxdb.jpg|alt=architecture_image]]
 
+## The Dashboard
+
 ## Fossdash : setup InfluxDB and Grafana Dashboard 
 * Clone this repository: https://github.com/Orange-OpenSource/fossdash
 * Configure Environment variable for grafana and influxDB
@@ -92,7 +94,15 @@ This project is divided into two parts:
 * The Project Mentor : Nicolas Toussaint ([NicolasToussaint](https://github.com/NicolasToussaint))
 * Mentor(s): Gaurav Mishra (@GMishx), Shaheem Azmal (@shaheemazmalmmd), Sandipbhuyan (@sandipbhuyan) 
 
+## FUTURE PLANS
 
+## Things I learned from Google Summer of Code 
+
+## Want to connect with me?
+- [LinkedIn - darshan-kansagara](https://www.linkedin.com/in/darshan-kansagara/)
+- [GitHub - darshank15 ](https://github.com/darshank15)
+- [Facebook - darshankansagara97](https://www.facebook.com/darshankansagara97) 
+- [Email](mailto:kansagara.darshan97@gmail.com)
 
 ## Weekly Report
 ### Community Bonding (04-May - 01-June)
