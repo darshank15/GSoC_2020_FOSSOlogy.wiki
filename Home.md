@@ -10,7 +10,7 @@ This project is divided into two parts:
 ## Architecture 
 [[https://github.com/darshank15/GSoC_2020_FOSSOlogy/blob/master/docs/architecture-docs/fossdash_influxdb.jpg|alt=architecture_image]]
 
-## The Dashboard : The Final Deliverable
+## The Dashboard : Final Deliverable
 <div>
  <span><img src="https://github.com/darshank15/GSoC_2020_FOSSOlogy/blob/master/dashboard-images/5_dashboard_images_26_June_2020.png" width="47%"></span>
  <span><img src="https://github.com/darshank15/GSoC_2020_FOSSOlogy/blob/master/dashboard-images/5_instance_specific_dashboard_images_21_July_2020.png" width="47%"></span>
