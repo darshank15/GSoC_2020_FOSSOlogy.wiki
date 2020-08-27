@@ -1,4 +1,5 @@
 # Welcome to the GSoC_2020_FOSSology (Fossdash) wiki!
+
 ## Introduction 
 FOSSology generates a large set of data that is exported to the time-series influx database and visualized with the help of Grafana. I Wrote a fossdash_publisher script that collects useful data from FOSSology DB (Postgres) and exposes them to influx DB. Developed a visualization dashboard in Grafana by integrating influx as an input data source.
 
@@ -77,9 +78,10 @@ This project is divided into two parts:
 
 ## Git Repository
 * GitHub Repo (Publisher script): https://github.com/fossology/fossology/
-  * My local working branch: https://github.com/darshank15/fossology/tree/fossdash_gsoc2020
   * Pull request:
-    * https://github.com/fossology/fossology/pull/1769
+    * https://github.com/fossology/fossology/pull/1791
+  * My local working branch: https://github.com/darshank15/fossology/tree/fossdash_gsoc2020
+
 * Github Repo (InfluxDB and Grafana Dashboard): https://github.com/Orange-OpenSource/fossdash
   * Accepted & Merged Pull Request:
     * https://github.com/Orange-OpenSource/fossdash/pull/1
@@ -144,8 +146,7 @@ So we can do groupby based on INSTANCE as well as based on TYPE.
 * Continue on including VERSION and build info into influxDB.
 * Created charts Panel for it into the grafana.
 * Link to new commits: https://github.com/darshank15/fossology/commit/9d741682df78aa728e704a91af2a1a772eeac1f7
-* New Dashboard Looks like as below.
-[[https://github.com/darshank15/GSoC_2020_FOSSOlogy/blob/master/dashboard-images/2_dashboard_images_18_June_2020.png]]
+* New Dashboard Looks like as: https://github.com/darshank15/GSoC_2020_FOSSOlogy/blob/master/dashboard-images/2_dashboard_images_18_June_2020.png
 * Started wiki page [Link to Wiki](https://github.com/darshank15/GSoC_2020_FOSSOlogy/wiki) for work done till now.
   * Included introduction, architecture, and codebase details of fossdash.
   * Included weekly report details.
@@ -157,8 +158,7 @@ So we can do groupby based on INSTANCE as well as based on TYPE.
 * segregated the VERSION content into three different parts: version, total commit since the last release, latest commit.
 * Link to Issue: https://github.com/darshank15/GSoC_2020_FOSSOlogy/issues/5
 * Link to commit: https://github.com/Orange-OpenSource/fossology/pull/1/commits/7226d27becd544d083d1a5d1feeaa0f3a088ae92
-* New Dashboard looks as follows.
-[[https://github.com/darshank15/GSoC_2020_FOSSOlogy/blob/master/dashboard-images/3_dashboard_images_26_June_2020.png]]
+* New Dashboard looks as follows.https://github.com/darshank15/GSoC_2020_FOSSOlogy/blob/master/dashboard-images/3_dashboard_images_26_June_2020.png
 
 ### Week_5 (29-June to 04-July)
 * Rename UUID on a Fossology instance
@@ -276,5 +276,6 @@ So we can do groupby based on INSTANCE as well as based on TYPE.
   * Link to document and steps are here: 
     * https://github.com/darshank15/GSoC_2020_FOSSOlogy/wiki#configuration---to-get-started-with-fossdash
     * https://github.com/darshank15/GSoC_2020_FOSSOlogy/wiki#fossdash---grafana-dashboard
+
 
 
