@@ -113,6 +113,15 @@ This project is divided into two parts:
  * Continue contributing to FOSSology.
 
 ## Things I learned from Google Summer of Code 
+* Got a deep drive knowledge on Python.
+* Learned about Time-series databases such as influxDB and Prometheus and their client library.
+* Learned Grafana, its Configuration, setup data source, plugging, Creating dashboard.
+* Learned PHP language. I used PHP first time in this project and learned to code from this project.
+* Sharpen my skills on various GIT commands such as rebase, revert, reset and pull request.
+* Learned to work in Linux based environment and learned more on useful commands such as grep, find and crontab etc..
+* Learned the importance of time management when working in a collaborative team to deliver milestones.
+* Improved my communication & presentation skill
+
 
 ## Want to connect with me?
 - [LinkedIn - darshan-kansagara](https://www.linkedin.com/in/darshan-kansagara/)
