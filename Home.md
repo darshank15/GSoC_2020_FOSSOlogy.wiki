@@ -20,16 +20,16 @@ This project is divided into two parts:
 [[Fossdash-setup---Getting-started]]
 
 ## Changes in Codebase
+* Wrote a `fossdash-publisher` script in python to get the latest data from Postgres and convert them to InfluxDB standard formate and then push them to InfluxDB. 
+  * `install/fossdash/fossdash-publish.py.in`
+  * Metric-reported config for fossdash: `install/fossdash/fossdash_metrics.yml`
+* changes in respective `Makefile`
 * Added fossdash configuration.
   * `src/lib/php/fossdash-config.php`
   * `src/www/ui/admin-fossdash-config.php`
 * Changes in fossology sysconfig UI to add Bootstrap classes.
   * `src/www/ui/admin-config.php`
   * `src/lib/php/common-sysconfig.php`
-* changes in respective `Makefile`
-* Wrote a `fossdash-publisher` script in python to get the latest data from Postgres and convert them to InfluxDB standard formate and then push them to InfluxDB. 
-  * `install/fossdash/fossdash-publish.py.in`
-  * Metric-reported config for fossdash: `install/fossdash/fossdash_metrics.yml`
 * Developed a Dashboard in grafana to show these data metrics in a meaningful way.
   * Generic Dashboard: It shows combined information of all instances of fossology.
   * Instance-specific-Dashboard: It shows only instance-specific data metric on the dashboard. You can choose any specific instance name from the dropdown.
