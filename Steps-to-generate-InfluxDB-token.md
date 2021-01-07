@@ -12,4 +12,4 @@
        ```
 * Paste the shared secret in the VERIFY SIGNATURE block
 * Copy the Token from the left box
-* Test the token with: `curl -XPOST "localhost:8086/query?db=fossology_db"  -H 'Authorization: <token>' --data-urlencode 'q=show MEASUREMENTS'`
+* Test the token with: `curl -XPOST "localhost:8086/query?db=fossology_db"  -H 'Authorization: Bearer <token>' --data-urlencode 'q=show MEASUREMENTS'`
